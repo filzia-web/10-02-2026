@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    margin: 0;
+    padding: 20px;
+}
+
+#title {
+    text-align: center;
+    color: black;
+}
+
+.intro {
+    text-align: center;
+    color: pink ;
+    margin-bottom: 20px;
+}
+
+.identity {
+    background-color: azure;
+    padding: 5px;
+    width: 400px;
+    margin: 20 auto;
+    border-radius: 8px;
+}
+
+.item {
+    color: rgb(26, 25, 25);
+}
+
+.red {
+    color: rgb(32, 31, 31);
+}
+
+.brown {
+    color: black;
+}
+
+/* cita cita */
+
+.content {
+    background-color: plum;
+    width: 400px;
+    margin: 20 auto;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+/* judul cita cita*/
+#future {
+    font-weight: bold;
+    font-size: 18px;
+    color:rgb(255, 255, 255);
+}
+
+/* isi cita cita */
+.yellow {
+    color: rgb(197, 37, 64);
+    font-weight: bold;
+}
